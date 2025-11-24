@@ -1,0 +1,2 @@
+Type,Amt,Category,Description,Date
+Income,2000.00,salary,no,2025-11-24
